@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  static const String routName = "Home";
+  static const String routName = "homescreen";
 
   @override
   Widget build(BuildContext context) {
